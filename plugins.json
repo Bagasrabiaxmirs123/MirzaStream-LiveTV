@@ -40,6 +40,26 @@
     "fileHash": "sha256-6b73fa46399deac0cb593ce6ee70b02a0884692cc057bb5a2c1a7b4415ab92a4"
   },
   {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=iptv-org.github.io&sz=%size%",
+    "fileHash": "sha256-cbc3debd5a14b1892147367d679b0624723d768eb6ed1a1e2cecf989423b3ef5",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Zivalez/zvlzPlay",
+    "fileSize": 20999,
+    "status": 3,
+    "authors": [
+      "Zivalez"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "IPTV",
+    "description": "Tonton saluran TV Indonesia via IPTV",
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/IPTV.cs3",
+    "name": "IPTV",
+    "jarHash": "sha256-4e63ed6484d830f4e9f145c446883d85349a9892a98ae840794765ff725f882e"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/ReplayZone.cs3",
     "status": 1,
     "version": 4,
