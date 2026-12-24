@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/DamiTVProvider.cs3",
+    "status": 1,
+    "version": 25,
+    "name": "DamiTVProvider",
+    "internalName": "DamiTVProvider",
+    "authors": [
+      "KSHITIJ8473"
+    ],
+    "description": "Live sports HIGH QAULITY",
+    "fileSize": 62025,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAvvc01IqbjrBZ-AhXwvyrIblnaJBA04IUNKmJNRbqEh46fWVItaGuoRsj&s=10",
+    "apiVersion": 1,
+    "fileHash": "sha256-bcbd165dd27e764cfd382a4c84379e47e7d83744b498bbe342eb4cca0ca520d5"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/IndoTV.cs3",
+    "status": 1,
+    "version": 10,
+    "name": "IndoTV",
+    "internalName": "IndoTV",
+    "authors": [
+      "TeKuma25"
+    ],
+    "description": "Siaran langsung saluran televisi nasional dan internasional Indonesia dari IndoTV.",
+    "fileSize": 21145,
+    "repositoryUrl": "https://github.com/TeKuma25/IndoStream",
+    "language": "id",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=%size%",
+    "apiVersion": 1,
+    "fileHash": "sha256-6b73fa46399deac0cb593ce6ee70b02a0884692cc057bb5a2c1a7b4415ab92a4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/LIVETVProvider.cs3",
+    "status": 1,
+    "version": 38,
+    "name": "LIVETVProvider",
+    "internalName": "LIVETVProvider",
+    "authors": [
+      "raghav,cnc"
+    ],
+    "description": "Watch LIVE TV channels & sports via LIVE TV",
+    "fileSize": 94088,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://png.pngtree.com/png-vector/20191026/ourmid/pngtree-live-icon-design-template-vector-isolated-illustration-png-image_1874482.jpg",
+    "apiVersion": 1,
+    "fileHash": "sha256-8b1a2b068af560703881e76af4d0022b07865bd501baa889d690de27a80d6479"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/ReplayZone.cs3",
+    "status": 1,
+    "version": 4,
+    "name": "ReplayZone",
+    "internalName": "ReplayZone",
+    "authors": [
+      "raghav"
+    ],
+    "description": "Sports Replays — Football, Baseball, Rugby & Motorsport",
+    "fileSize": 36606,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://media.istockphoto.com/id/1321048723/vector/r-letter-in-the-circle-logo.jpg?s=612x612&w=0&k=20&c=S9TWFtRs2omUlxY2RsyUImNadAVyK3xLdMZJOxAfpSM=",
+    "apiVersion": 1,
+    "fileHash": "sha256-a095b1f37e1e49e02253ee0fd45930d7322f320888a326037f1871d4b006682e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/StreamedPk.cs3",
+    "status": 1,
+    "version": 12,
+    "name": "StreamedPk",
+    "internalName": "StreamedPk",
+    "authors": [
+      "RAGHAV"
+    ],
+    "description": "ALL LIVE SPORTS WITH MULTIPLE SERVER",
+    "fileSize": 51492,
+    "repositoryUrl": "https://github.com/yonkou0/CloudStreamRepo",
+    "language": "en",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://streamed.pk/favicon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-a52a83c09e69df3f65e25791e202903982d532da3be41900b3c8024174112f29"
+  }
+]

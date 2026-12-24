@@ -1,0 +1,8 @@
+{
+  "name": "MirzaStream-LiveTV",
+  "description": "Ekstensi CloudStream MirzaStream-LiveTV",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Bagasrabiaxmirs123/MirzaStream-LiveTV/main/plugins.json"
+  ]
+}
